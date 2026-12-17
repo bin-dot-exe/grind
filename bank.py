@@ -19,3 +19,8 @@ class bankAccount:
         if amount > self.balance:
             raise InsufficientFunds("Not enough money")
         self.balance -= amount
+
+    def transfer(self, other, amount):
+        self.withdraw(amount)
+        other.deposit(amount)
+
