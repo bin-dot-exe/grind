@@ -1,0 +1,19 @@
+#Grind folder
+
+Python practice project focused on automated testing with pytest
+
+##What is inside?
+-calculator.py: basic math functions to test pytest
+-bank.pyL a bankAccount class ( deposit, withdraw, trnasfer) wit error handling 
+
+##SKills practised
+-Unit testing with pytest
+-Fixtures and paramatized test
+-Testing for errors with pytest.raises
+-Test driven developmet (TDD)
+-Git and GitHub
+
+##How to run 
+1. Install Python and run : pip install pytest
+2. Clone the repo
+3. Run; pytest -v
